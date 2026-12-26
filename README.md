@@ -14,6 +14,8 @@ Drop the sheets into ChatGPT or Claude, explain the dots, give it your video
 topic, and ask what pattern the yellow-dot thumbnails share. That pattern is
 your next thumbnail design brief.
 
+![ThumbGrid demo grid](docs/demo.svg)
+
 ## Install
 
 ```bash
